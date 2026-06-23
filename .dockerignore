@@ -1,0 +1,41 @@
+# Git / repo metadata
+.git
+.git/**
+
+# Local dependencies and build output
+.venv
+**/.venv
+node_modules/
+dashboard-react/node_modules/
+dashboard-react/dist/
+dist/
+build/
+*.egg-info/
+__pycache__/
+*.py[co]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage/
+
+# Secrets / environment files
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Voice Garden data that should stay out of the web image
+recordings.json
+dashboard-react/public/recordings.json
+dashboard-react/public/audio/
+dashboard-react/public/analysis/
+
+# Misc caches / tooling artifacts
+.refcache/
+.ds-sync/
+ds-bundle/
+.design-sync/
+voice-garden-starter.zip
+.DS_Store
+Thumbs.db
