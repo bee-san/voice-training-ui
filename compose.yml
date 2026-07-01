@@ -1,0 +1,9 @@
+services:
+  web:
+    build:
+      context: .
+      target: web
+    image: voice-garden-web:local
+    ports:
+      - "8080:80"
+    restart: unless-stopped

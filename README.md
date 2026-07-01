@@ -16,6 +16,10 @@ Open your coding agent of choice and ask it to read CLAUDE.md. It will give you 
 
 If you don't know what a coding agent is or how to do this, DM me. I will see about packaging it for you in an easier format, but it will be less useful as I will have to remove the AI features.
 
+## Deployment
+
+See `DEPLOYMENT.md` for the production Docker image, local smoke-test commands, and the privacy-safe recording workflow. The image serves only the built static dashboard; it does not run the Vite dev server or bake private takes into the runtime image.
+
 ## License
 
 All code and content I wrote — `analyze.py`, the React dashboard, the Claude Code skill, and the docs — is licensed under the **MIT License** (see `LICENSE`).
