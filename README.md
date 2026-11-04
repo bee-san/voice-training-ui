@@ -1,5 +1,7 @@
 # Voice Garden
 
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 ![HLdkXJnXwAAVpuS.jpg](HLdkXJnXwAAVpuS.jpg)
 
 This is the only part of this repo that is primarily written by a human!! I am warning you this because I think AI disclosure is important.
